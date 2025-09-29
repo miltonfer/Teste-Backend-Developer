@@ -1,0 +1,113 @@
+# Maven
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Spring Boot
+spring-boot-*.jar
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# Spring Boot DevTools
+.reloadtrigger
+
+# IntelliJ IDEA
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# VS Code
+.vscode/
+.settings/
+.project
+.classpath
+
+# Eclipse
+.metadata
+bin/
+tmp/
+*.tmp
+*.bak
+*.swp
+*~.nib
+local.properties
+.loadpath
+.recommenders
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+*.log.*
+
+# Runtime
+*.pid
+*.tmp
+*.temp
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Environment variables
+.env
+.env.local
+.env.production
+
+# Spring Boot specific
+application-*.yml
+application-*.yaml
+application-*.properties
+!application.properties
+!application-test.properties
+
+# H2 Database (for tests)
+*.h2.db
+*.h2.lock.db
+
+# Actuator sensitive endpoints
+/actuator/
+
+# Docker
+docker-compose.override.yml
+
+# Backup files
+*~
+*.bak
+*.backup
+*.orig
+
+# JVM crash logs
+hs_err_pid*
+
+# Spring Boot build info
+build-info.properties
+
+# Spring Boot fat jar
+*.jar.original
+
+# Spring Boot properties (sensitive)
+application-prod.properties
+application-production.properties
